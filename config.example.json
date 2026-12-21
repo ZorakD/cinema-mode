@@ -1,0 +1,86 @@
+{
+  "CinemaPlanGuid": "a1841308-3541-4fab-bc81-f71556f20b4a",
+  "UltimatePerformancePlanGuid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+  "TurnOffDisplayInCinemaMode": true,
+  "TurnOffDisplayDelayMs": 2000,
+  "SleepStreamDockInCinemaMode": true,
+  "TurnOffPeripheralsRgbInCinemaMode": true,
+  "CloseOtherUserWindows": true,
+  "RestoreAppsOnExitCinemaMode": true,
+  "EnableGlobalHotkey": true,
+  "HotkeyVk": 19,
+  "HotkeyCtrl": false,
+  "HotkeyAlt": false,
+  "HotkeyShift": false,
+  "HotkeyWin": false,
+  "HotkeyDoubleTap": true,
+  "HotkeyDoubleTapMs": 450,
+  "AutoEnterCinemaOnIdle": true,
+  "AutoEnterIdleMinutes": 5,
+  "RequireNoOpenAppsAndLowCpu": true,
+  "MaxCpuPercentForAutoIdle": 20,
+  "AutoWakeOnActivity": true,
+  "AutoWakeActiveSeconds": 10,
+  "ManageMediaServerInCinemaMode": true,
+  "MediaServerCloseDelayMinutes": 5,
+  "MediaServerExePath": "C:\\Program Files\\Plex\\Plex Media Server\\Plex Media Server.exe",
+  "ShowNotifications": true,
+  "ProtectedProcessPrefixes": [
+    "Plex",
+    "qbittorrent",
+    "nvcontainer",
+    "NVIDIA"
+  ],
+  "ManagedApps": [
+    {
+      "Name": "Discord",
+      "ProcessNames": ["Discord", "DiscordSystemHelper"],
+      "LaunchPath": "%LOCALAPPDATA%\\Discord\\Update.exe",
+      "LaunchArgs": "--processStart Discord.exe",
+      "ForceKillAfterGraceful": true,
+      "Enabled": true
+    },
+    {
+      "Name": "VSD Craft (StreamDock)",
+      "ProcessNames": ["VSD Craft", "CefViewWing", "SystemMonitor", "node20"],
+      "LaunchPath": "C:\\Program Files (x86)\\VSD Craft\\VSD Craft.exe",
+      "LaunchArgs": "--RunInBackground",
+      "ForceKillAfterGraceful": true,
+      "Enabled": true
+    },
+    {
+      "Name": "PowerToys",
+      "ProcessNames": [
+        "PowerToys",
+        "PowerToys.PowerLauncher",
+        "PowerToys.Peek.UI",
+        "PowerToys.QuickAccess",
+        "PowerToys.Awake",
+        "PowerToys.ColorPickerUI",
+        "PowerToys.FancyZones",
+        "Microsoft.CmdPal.UI",
+        "Microsoft.CmdPal.Ext.PowerToys"
+      ],
+      "LaunchPath": "C:\\Program Files\\PowerToys\\PowerToys.exe",
+      "LaunchArgs": "",
+      "ForceKillAfterGraceful": true,
+      "Enabled": true
+    },
+    {
+      "Name": "Steam",
+      "ProcessNames": ["steam", "steamwebhelper"],
+      "LaunchPath": "",
+      "LaunchArgs": "-silent",
+      "ForceKillAfterGraceful": true,
+      "Enabled": true
+    },
+    {
+      "Name": "Spotify",
+      "ProcessNames": ["Spotify"],
+      "LaunchPath": "",
+      "LaunchArgs": "",
+      "ForceKillAfterGraceful": true,
+      "Enabled": true
+    }
+  ]
+}

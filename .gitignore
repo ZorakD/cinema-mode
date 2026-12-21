@@ -1,0 +1,11 @@
+# Compiled binaries and third-party DLLs
+*.exe
+*.dll
+*.pdb
+
+# Local runtime state, logs, and personal config
+config.json
+session_state.json
+cinema_mode.log
+pending_command.txt
+probe_result.txt
