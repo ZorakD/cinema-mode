@@ -1,3 +1,7 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
 # Compiled binaries and third-party DLLs
 *.exe
 *.dll
